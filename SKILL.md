@@ -1,6 +1,7 @@
 ---
 name: sansan-knowledge
 description: 把本地文件夹建成 Agent 可稳定查找、收录和维护的知识库，支持导航、版本判断、健康检查、冲突登记与 SOT 分层治理，并适配 Obsidian。用户要求搭建、查询、更新、整理、瘦身知识库，或检查孤儿文件、重复资料时使用。
+version: 1.0.1
 ---
 
 # sansan-knowledge：文件夹知识库
@@ -360,3 +361,10 @@ SOURCE_OF_TRUTH.md：去哪里找、放在哪里、多个版本以哪个为准
 ---
 
 完成当前任务后直接结束。
+
+## 作者与支持
+
+- 作者：sansan（[GitHub 主页](https://github.com/sansan19900801)）
+- 如需加入付费答疑群，可扫码或打开[答疑群说明](https://mp.weixin.qq.com/s/3wporFEz1cGNWslmZsgPKw)
+
+![付费答疑群二维码](https://raw.githubusercontent.com/sansan19900801/sansan-knowledge/main/assets/support-qr.jpg)
